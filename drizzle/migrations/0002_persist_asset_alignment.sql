@@ -1,0 +1,1 @@
+ALTER TABLE public.studio_assets ADD COLUMN aligned boolean NOT NULL DEFAULT false;

@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797172406340,
+      "tag": "0000_create_studio_outfits",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797172436045,
+      "tag": "0001_create_studio_assets",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797172726923,
+      "tag": "0002_persist_asset_alignment",
+      "breakpoints": true
+    }
+  ]
+}
